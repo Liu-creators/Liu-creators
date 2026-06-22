@@ -39,6 +39,7 @@
 | [context-pilot](https://github.com/Liu-creators/context-pilot) | Obsidian AI 写作插件，上下文感知智能辅助 | TypeScript |
 | [local-rag-demo-langchain4j](https://github.com/Liu-creators/local-rag-demo-langchain4j) | 本地 Ollama + Qdrant RAG 全链路实现 | Java |
 | [my-spring](https://github.com/Liu-creators/my-spring) | 手写 IOC 容器（含组件扫描） | Java |
+| [liu-skills](https://github.com/Liu-creators/liu-skills) | 个人编写的 Cursor Agent 技能合集 | TypeScript |
 
 ---
 
